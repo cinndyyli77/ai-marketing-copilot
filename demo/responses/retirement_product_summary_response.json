@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "campaign_name": "Retirement Savings Information Campaign",
+    "objective": "Encourage eligible existing bank customers to request more information about retirement savings options.",
+    "duration_days": 28,
+    "target_audience": "Customers who previously responded positively, older adults 60+, and retired individuals.",
+    "channels": [
+      "email",
+      "phone"
+    ],
+    "evidence_backed_channels": [
+      "phone"
+    ],
+    "assumption_based_channels": [
+      "email"
+    ],
+    "total_budget": 25000,
+    "budget_breakdown": [
+      {
+        "category": "phone_calls",
+        "amount": 15000,
+        "share": 0.6
+      },
+      {
+        "category": "email_campaign",
+        "amount": 10000,
+        "share": 0.4
+      }
+    ],
+    "content_calendar_items": 4,
+    "weeks_covered": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "key_message_count": 3,
+    "cited_insights": [
+      {
+        "insight_id": "SEG_001",
+        "segment": "Said yes in a previous campaign",
+        "response_rate": 0.6511
+      },
+      {
+        "insight_id": "SEG_004",
+        "segment": "Age 60+",
+        "response_rate": 0.396
+      },
+      {
+        "insight_id": "SEG_007",
+        "segment": "Retired",
+        "response_rate": 0.2526
+      },
+      {
+        "insight_id": "SEG_012",
+        "segment": "Reached by cellular",
+        "response_rate": 0.1474
+      }
+    ],
+    "limitations_count": 6
+  },
+  "summary_text": "Retirement Savings Information Campaign is a 28-day campaign on email and phone with a total budget of 25,000. It cites 4 historical insight(s) (SEG_001, SEG_004, SEG_007, SEG_012). 1 of 2 channel(s) are backed by historical evidence; 1 rely on planning assumptions. The largest budget line is phone_calls (60%). The calendar has 4 item(s) across week(s) 1, 2, 3, 4.",
+  "future_recommendations": [
+    "Pilot email with a small test group and track response before scaling, because the historical data covers phone campaigns only and does not measure email performance.",
+    "Report results separately for the cited segments and compare them with their historical phone response rates (Said yes in a previous campaign 65.1%; Age 60+ 39.6%; Retired 25.3%) as a reference, not a target.",
+    "Treat the historical overall response rate (11.27%) only as a reference point: it comes from phone campaigns for term deposits, so set real targets after the first weeks of results.",
+    "Re-allocate the budget after the pilot. The dataset has no cost data, so the current split (largest line: phone_calls, 60%) is a planning assumption.",
+    "Have compliance review the key messages and calendar against the 6 constraint(s) in the brief before launch."
+  ],
+  "validation": {
+    "passed": true,
+    "errors": []
+  }
+}

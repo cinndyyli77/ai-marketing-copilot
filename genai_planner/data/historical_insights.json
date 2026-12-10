@@ -1,0 +1,161 @@
+{
+  "dataset_summary": {
+    "sample_size": 41176,
+    "positive_responses": 4639,
+    "overall_response_rate": 0.1127
+  },
+  "insights": [
+    {
+      "insight_id": "SEG_001",
+      "dimension": "previous_outcome",
+      "segment": "Said yes in a previous campaign",
+      "sample_size": 1373,
+      "response_rate": 0.6511,
+      "comparison": "Higher than overall average (5.78x); higher than the average for customers called in the same months (1.61x)."
+    },
+    {
+      "insight_id": "SEG_002",
+      "dimension": "previous_outcome",
+      "segment": "Said no in a previous campaign",
+      "sample_size": 4252,
+      "response_rate": 0.1423,
+      "comparison": "Higher than overall average (1.26x); lower than the average for customers called in the same months (0.70x)."
+    },
+    {
+      "insight_id": "SEG_003",
+      "dimension": "previous_outcome",
+      "segment": "Not contacted before",
+      "sample_size": 35551,
+      "response_rate": 0.0883,
+      "comparison": "Lower than overall average (0.78x); similar to the average for customers called in the same months (0.97x)."
+    },
+    {
+      "insight_id": "SEG_004",
+      "dimension": "age",
+      "segment": "Age 60+",
+      "sample_size": 1192,
+      "response_rate": 0.396,
+      "comparison": "Higher than overall average (3.51x); higher than the average for customers called in the same months (1.12x)."
+    },
+    {
+      "insight_id": "SEG_005",
+      "dimension": "age",
+      "segment": "Under 25",
+      "sample_size": 1067,
+      "response_rate": 0.2399,
+      "comparison": "Higher than overall average (2.13x); higher than the average for customers called in the same months (1.15x)."
+    },
+    {
+      "insight_id": "SEG_006",
+      "dimension": "job",
+      "segment": "Students",
+      "sample_size": 875,
+      "response_rate": 0.3143,
+      "comparison": "Higher than overall average (2.79x); higher than the average for customers called in the same months (1.12x)."
+    },
+    {
+      "insight_id": "SEG_007",
+      "dimension": "job",
+      "segment": "Retired",
+      "sample_size": 1718,
+      "response_rate": 0.2526,
+      "comparison": "Higher than overall average (2.24x); higher than the average for customers called in the same months (1.12x)."
+    },
+    {
+      "insight_id": "SEG_008",
+      "dimension": "job",
+      "segment": "Admin jobs",
+      "sample_size": 10419,
+      "response_rate": 0.1297,
+      "comparison": "Higher than overall average (1.15x); similar to the average for customers called in the same months (1.04x)."
+    },
+    {
+      "insight_id": "SEG_009",
+      "dimension": "job",
+      "segment": "Blue-collar jobs",
+      "sample_size": 9253,
+      "response_rate": 0.069,
+      "comparison": "Lower than overall average (0.61x); lower than the average for customers called in the same months (0.89x)."
+    },
+    {
+      "insight_id": "SEG_010",
+      "dimension": "job",
+      "segment": "Services jobs",
+      "sample_size": 3967,
+      "response_rate": 0.0814,
+      "comparison": "Lower than overall average (0.72x); similar to the average for customers called in the same months (0.92x)."
+    },
+    {
+      "insight_id": "SEG_011",
+      "dimension": "education",
+      "segment": "University degree",
+      "sample_size": 12164,
+      "response_rate": 0.1372,
+      "comparison": "Higher than overall average (1.22x); higher than the average for customers called in the same months (1.04x)."
+    },
+    {
+      "insight_id": "SEG_012",
+      "dimension": "contact_method",
+      "segment": "Reached by cellular",
+      "sample_size": 26135,
+      "response_rate": 0.1474,
+      "comparison": "Higher than overall average (1.31x); higher than the average for customers called in the same months (1.05x). Within the same months: cellular 14.7%, landline 10.4%. Phone calls only."
+    },
+    {
+      "insight_id": "SEG_013",
+      "dimension": "contact_method",
+      "segment": "Reached by landline",
+      "sample_size": 15041,
+      "response_rate": 0.0523,
+      "comparison": "Lower than overall average (0.46x); lower than the average for customers called in the same months (0.82x). Within the same months: cellular 14.7%, landline 10.4%. Phone calls only."
+    },
+    {
+      "insight_id": "SEG_014",
+      "dimension": "contact_frequency",
+      "segment": "Call 1 in the same campaign",
+      "sample_size": 41176,
+      "response_rate": 0.0558,
+      "comparison": "Success rate of this one call, so not comparable with the overall average. Later calls were 61.1% of all calls and 50.4% of subscriptions."
+    },
+    {
+      "insight_id": "SEG_015",
+      "dimension": "contact_frequency",
+      "segment": "Call 3 in the same campaign",
+      "sample_size": 12974,
+      "response_rate": 0.0442,
+      "comparison": "Success rate of this one call, so not comparable with the overall average. Later calls were 26.5% of all calls and 12.0% of subscriptions."
+    },
+    {
+      "insight_id": "SEG_016",
+      "dimension": "contact_frequency",
+      "segment": "Call 5 in the same campaign",
+      "sample_size": 4984,
+      "response_rate": 0.0241,
+      "comparison": "Success rate of this one call, so not comparable with the overall average. Later calls were 14.6% of all calls and 4.0% of subscriptions."
+    },
+    {
+      "insight_id": "SEG_017",
+      "dimension": "year",
+      "segment": "Called in 2008",
+      "sample_size": 27682,
+      "response_rate": 0.0484,
+      "comparison": "Lower than overall average. Background only: month rates mix season with year, so this data does not show a best launch month."
+    },
+    {
+      "insight_id": "SEG_018",
+      "dimension": "year",
+      "segment": "Called in 2009",
+      "sample_size": 11436,
+      "response_rate": 0.1947,
+      "comparison": "Higher than overall average. Background only: month rates mix season with year, so this data does not show a best launch month."
+    },
+    {
+      "insight_id": "SEG_019",
+      "dimension": "year",
+      "segment": "Called in 2010",
+      "sample_size": 2058,
+      "response_rate": 0.5214,
+      "comparison": "Higher than overall average. Background only: month rates mix season with year, so this data does not show a best launch month."
+    }
+  ]
+}

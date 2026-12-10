@@ -1,0 +1,114 @@
+{
+  "campaign_plan": {
+    "campaign_name": "Cashback Credit Card Launch Campaign",
+    "recommended_target_audience": {
+      "description": "Existing bank customers who previously responded positively to a campaign. Prior engagement is used only to prioritize outreach, not to determine credit eligibility.",
+      "supporting_insight_ids": [
+        "SEG_001"
+      ]
+    },
+    "campaign_strategy": {
+      "objective": "Encourage qualified existing bank customers to apply for the cashback credit card.",
+      "positioning": "Professional, helpful, and transparent offering cashback rewards on everyday purchases with no annual fee during the first year.",
+      "duration_days": 21
+    },
+    "key_messages": [
+      {
+        "message": "Earn cashback on everyday purchases with our new credit card.",
+        "brand_alignment": "professional, helpful, transparent"
+      },
+      {
+        "message": "Enjoy a no‑annual‑fee first year and start saving immediately.",
+        "brand_alignment": "professional, helpful, transparent"
+      },
+      {
+        "message": "Apply today and start earning rewards—eligibility and terms apply.",
+        "brand_alignment": "professional, helpful, transparent"
+      }
+    ],
+    "channel_plan": [
+      {
+        "channel": "email",
+        "reason": "Email allows personalized messaging and easy tracking of engagement. No historical email data is available, so this channel is used as a planning assumption.",
+        "supporting_insight_ids": []
+      },
+      {
+        "channel": "phone",
+        "reason": "Historical phone data showed a 14.7% cellular response rate versus 10.4% for landline within the same months. This descriptive result supports testing phone outreach but does not prove a causal channel effect.",
+        "supporting_insight_ids": [
+          "SEG_012"
+        ]
+      }
+    ],
+    "content_calendar": [
+      {
+        "week": 1,
+        "channel": "email",
+        "content": "Subject: Earn cashback on everyday purchases—no annual fee first year. Body: Highlight benefits, eligibility reminder, and call‑to‑action to apply online."
+      },
+      {
+        "week": 2,
+        "channel": "phone",
+        "content": "First call: Introduce the cashback credit card, explain no annual fee for the first year, and invite the customer to apply. Record response."
+      },
+      {
+        "week": 3,
+        "channel": "phone",
+        "content": "Second call (if no response to first): Re‑emphasize benefits, address any questions, and provide a direct link to the application portal."
+      }
+    ],
+    "budget_allocation": [
+      {
+        "category": "email",
+        "amount": 5000
+      },
+      {
+        "category": "phone",
+        "amount": 15000
+      },
+      {
+        "category": "creative",
+        "amount": 5000
+      },
+      {
+        "category": "compliance",
+        "amount": 3000
+      },
+      {
+        "category": "contingency",
+        "amount": 2000
+      }
+    ],
+    "evidence_used": [
+      {
+        "insight_id": "SEG_001",
+        "explanation": "Customers who said yes in a previous campaign had a 65.11% response rate and were 1.61x higher than customers contacted in the same months."
+      },
+      {
+        "insight_id": "SEG_012",
+        "explanation": "Within the same months, cellular phone contact had a 14.7% response rate versus 10.4% for landline contact; this is descriptive phone evidence only."
+      }
+    ],
+    "assumptions_and_limitations": [
+      "The historical data reflects Portuguese bank phone campaigns for term deposits; it is not causal evidence for a credit card product or for email effectiveness.",
+      "Targeting is based solely on prior campaign engagement; age, occupation, education, or other sensitive characteristics are not used for eligibility or exclusion.",
+      "Phone contact frequency insights describe recorded calls and do not prove that changing frequency causes higher response.",
+      "Email channel usage is a planning assumption; no historical email response rates are available.",
+      "Same-month comparisons are used as the more cautious basis where available, but they remain descriptive associations.",
+      "Compliance review is required before finalizing any outreach to ensure regulatory and privacy requirements are met."
+    ]
+  },
+  "metadata": {
+    "provider": "Groq",
+    "model": "openai/gpt-oss-20b",
+    "generated_at": "2026-12-10T04:14:27+00:00",
+    "mode": "cached_sample",
+    "attempts": 0,
+    "latency_seconds": 0.0,
+    "insights_source": "server",
+    "validation": {
+      "passed": true,
+      "errors": []
+    }
+  }
+}

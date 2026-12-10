@@ -1,0 +1,18 @@
+{
+  "product_name": "High-Yield Savings Account",
+  "product_description": "A savings account offering a competitive interest rate with no monthly maintenance fee.",
+  "campaign_objective": "Encourage existing bank customers to open a high-yield savings account.",
+  "estimated_budget": 20000,
+  "target_platforms": [
+    "email",
+    "SMS"
+  ],
+  "brand_style": "professional, trustworthy, and clear",
+  "campaign_duration_days": 28,
+  "constraints": [
+    "Use only the supplied historical insights for data-based targeting.",
+    "Do not invent response rates, sample sizes, or customer statistics.",
+    "Avoid guaranteed-return claims.",
+    "Do not contact customers more than twice per channel."
+  ]
+}

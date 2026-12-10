@@ -1,0 +1,115 @@
+{
+  "campaign_plan": {
+    "campaign_name": "High-Yield Savings Account Launch",
+    "recommended_target_audience": {
+      "description": "Existing customers who previously responded positively to campaigns, older adults aged 60+, and students.",
+      "supporting_insight_ids": [
+        "SEG_001",
+        "SEG_004",
+        "SEG_006"
+      ]
+    },
+    "campaign_strategy": {
+      "objective": "Encourage existing bank customers to open a high-yield savings account.",
+      "positioning": "Professional, trustworthy, and clear.",
+      "duration_days": 28
+    },
+    "key_messages": [
+      {
+        "message": "Earn more with our high-yield savings account.",
+        "brand_alignment": "Professional, trustworthy, clear"
+      },
+      {
+        "message": "No monthly maintenance fee and competitive interest rates.",
+        "brand_alignment": "Professional, trustworthy, clear"
+      },
+      {
+        "message": "Secure your future with a trusted partner.",
+        "brand_alignment": "Professional, trustworthy, clear"
+      }
+    ],
+    "channel_plan": [
+      {
+        "channel": "email",
+        "reason": "Allows detailed information and direct link to the application page.",
+        "supporting_insight_ids": []
+      },
+      {
+        "channel": "SMS",
+        "reason": "Provides a concise reminder that can prompt quick action.",
+        "supporting_insight_ids": []
+      }
+    ],
+    "content_calendar": [
+      {
+        "week": 1,
+        "channel": "email",
+        "content": "Subject: Discover a higher return on your savings. Body: Learn how our high‑yield savings account can help you grow your money without monthly fees. Call to action: [campaign landing page]"
+      },
+      {
+        "week": 2,
+        "channel": "SMS",
+        "content": "Open your high‑yield savings account today and start earning more. No monthly fee. Apply now: [campaign landing page]"
+      },
+      {
+        "week": 3,
+        "channel": "email",
+        "content": "Subject: Why our high‑yield savings account is right for you. Body: Highlight benefits for older adults and students. Call to action: [campaign landing page]"
+      },
+      {
+        "week": 4,
+        "channel": "SMS",
+        "content": "Last chance to open your high‑yield savings account and enjoy a competitive rate. No monthly fee. Apply: [campaign landing page]"
+      }
+    ],
+    "budget_allocation": [
+      {
+        "category": "Email Campaign",
+        "amount": 12000
+      },
+      {
+        "category": "SMS Campaign",
+        "amount": 6000
+      },
+      {
+        "category": "Creative & Production",
+        "amount": 2000
+      }
+    ],
+    "evidence_used": [
+      {
+        "insight_id": "SEG_001",
+        "explanation": "Customers who said yes in a previous campaign had a 1.61x higher response rate in the same months compared to the average for customers called in those months."
+      },
+      {
+        "insight_id": "SEG_004",
+        "explanation": "Customers aged 60+ had a 1.12x higher response rate in the same months compared to the average for customers called in those months."
+      },
+      {
+        "insight_id": "SEG_006",
+        "explanation": "Students had a 1.12x higher response rate in the same months compared to the average for customers called in those months."
+      }
+    ],
+    "assumptions_and_limitations": [
+      "Historical data comes from Portuguese bank phone campaigns for term deposits; it is not causal or guaranteed for email/SMS or for a savings account product.",
+      "Cross‑product and cross‑channel assumptions are made to inform targeting and channel selection; actual performance may differ.",
+      "The analysis does not provide evidence of effectiveness for email or SMS; channel recommendations are based on the brief and planning assumptions.",
+      "Target segments are presented as optional outreach audiences subject to compliance review; no segment is excluded solely on the basis of age, job, or education.",
+      "Response rates are historical and may not reflect future outcomes; no guarantees are implied.",
+      "The budget allocation is a planning estimate and may need adjustment based on actual campaign costs."
+    ]
+  },
+  "metadata": {
+    "provider": "Groq",
+    "model": "openai/gpt-oss-20b",
+    "generated_at": "2026-12-10T04:29:48+00:00",
+    "mode": "live",
+    "attempts": 1,
+    "latency_seconds": 2.806,
+    "insights_source": "server",
+    "validation": {
+      "passed": true,
+      "errors": []
+    }
+  }
+}

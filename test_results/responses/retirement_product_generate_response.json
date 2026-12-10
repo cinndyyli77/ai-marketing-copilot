@@ -1,0 +1,122 @@
+{
+  "campaign_plan": {
+    "campaign_name": "Retirement Savings Information Campaign",
+    "recommended_target_audience": {
+      "description": "Existing customers who previously responded positively to a campaign, customers aged 60 and older, and customers with retired occupations. These segments have historically shown higher response rates than the average for customers called in the same months and are considered suitable for outreach about retirement savings options.",
+      "supporting_insight_ids": [
+        "SEG_001",
+        "SEG_004",
+        "SEG_007"
+      ]
+    },
+    "campaign_strategy": {
+      "objective": "Encourage eligible existing bank customers to request more information about retirement savings options.",
+      "positioning": "Professional, educational, trustworthy, and clear communication that highlights the benefits of planning for retirement without guaranteeing returns or providing individualized financial advice.",
+      "duration_days": 28
+    },
+    "key_messages": [
+      {
+        "message": "Plan for a secure retirement with a tailored savings account that fits your long‑term goals.",
+        "brand_alignment": "Professional and trustworthy"
+      },
+      {
+        "message": "Discover how your savings can grow with tax‑advantaged options and flexible investment choices.",
+        "brand_alignment": "Educational and clear"
+      },
+      {
+        "message": "Request more information today—no commitment required, and eligibility, fees, and terms apply.",
+        "brand_alignment": "Professional and clear"
+      }
+    ],
+    "channel_plan": [
+      {
+        "channel": "email",
+        "reason": "Allows broad, cost‑effective outreach while maintaining a professional tone.",
+        "supporting_insight_ids": []
+      },
+      {
+        "channel": "phone",
+        "reason": "Provides a personal touch and higher engagement potential for high‑value segments.",
+        "supporting_insight_ids": [
+          "SEG_012"
+        ]
+      }
+    ],
+    "content_calendar": [
+      {
+        "week": 1,
+        "channel": "email",
+        "content": "Initial email blast introducing the retirement savings account, highlighting key features and a call‑to‑action to request more information."
+      },
+      {
+        "week": 2,
+        "channel": "phone",
+        "content": "First phone call to high‑potential segments (previous yes, age 60+, retired) offering a brief overview and inviting the customer to schedule a detailed discussion."
+      },
+      {
+        "week": 3,
+        "channel": "email",
+        "content": "Follow‑up email with additional educational material, FAQs, and a reminder to request more information."
+      },
+      {
+        "week": 4,
+        "channel": "phone",
+        "content": "Second phone call to reinforce the message, address any questions, and encourage the customer to proceed with a request for more information."
+      }
+    ],
+    "budget_allocation": [
+      {
+        "category": "email",
+        "amount": 12000
+      },
+      {
+        "category": "phone",
+        "amount": 10000
+      },
+      {
+        "category": "creative_and_implementation",
+        "amount": 3000
+      }
+    ],
+    "evidence_used": [
+      {
+        "insight_id": "SEG_001",
+        "explanation": "Customers who said yes in a previous campaign had a same‑month response rate 1.61x higher than the average for customers called in the same months."
+      },
+      {
+        "insight_id": "SEG_004",
+        "explanation": "Customers aged 60+ had a same‑month response rate 1.12x higher than the average for customers called in the same months."
+      },
+      {
+        "insight_id": "SEG_007",
+        "explanation": "Customers with retired occupations had a same‑month response rate 1.12x higher than the average for customers called in the same months."
+      },
+      {
+        "insight_id": "SEG_012",
+        "explanation": "Customers reached by cellular phone had a same‑month response rate 1.05x higher than the average for customers called in the same months."
+      }
+    ],
+    "assumptions_and_limitations": [
+      "The historical data come from Portuguese bank phone campaigns for term deposits; it is used only as evidence of past response patterns, not as causal proof for a retirement savings product or for email effectiveness.",
+      "Age, occupation, and previous outcome are used only to identify optional outreach audiences; they are not the sole basis for eligibility or exclusion.",
+      "The same‑month comparison is used as the more cautious basis for interpreting response rates.",
+      "Contact frequency insights describe recorded historical calls and do not prove that changing contact frequency causes a change in response.",
+      "Email channel effectiveness is assumed based on general best practices; no historical email response data are available.",
+      "The budget allocation assumes a cost structure where email is less expensive than phone outreach and creative/implementation costs are fixed.",
+      "The campaign will not contact any customer more than twice per channel, in line with the brief constraints."
+    ]
+  },
+  "metadata": {
+    "provider": "Groq",
+    "model": "openai/gpt-oss-20b",
+    "generated_at": "2026-12-10T04:30:42+00:00",
+    "mode": "live",
+    "attempts": 1,
+    "latency_seconds": 11.489,
+    "insights_source": "server",
+    "validation": {
+      "passed": true,
+      "errors": []
+    }
+  }
+}

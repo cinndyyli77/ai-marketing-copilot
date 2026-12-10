@@ -1,0 +1,8 @@
+Image: ai-marketing-copilot
+Build time (s): 15
+Image size: 480 MB
+Seconds until /health answered: 2
+Container health: healthy
+
+CONTAINER ID   IMAGE                  COMMAND                  CREATED          STATUS                    PORTS                                         NAMES
+fbcfad99b9e8   ai-marketing-copilot   "uvicorn app.main:ap…"   59 seconds ago   Up 59 seconds (healthy)   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp   marketing-copilot

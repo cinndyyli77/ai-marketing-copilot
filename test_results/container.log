@@ -1,0 +1,20 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     192.168.65.1:51279 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.65.1:60024 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.65.1:35339 - "GET /customer-insights HTTP/1.1" 200 OK
+INFO:     192.168.65.1:33890 - "POST /analyze-data HTTP/1.1" 200 OK
+INFO:     192.168.65.1:35614 - "GET /sample-briefs HTTP/1.1" 200 OK
+INFO:     192.168.65.1:64149 - "POST /generate-campaign-plan?mode=auto HTTP/1.1" 200 OK
+INFO:     192.168.65.1:58538 - "POST /summarize-campaign HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52490 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.65.1:56550 - "POST /generate-campaign-plan?mode=auto HTTP/1.1" 200 OK
+INFO:     192.168.65.1:16617 - "POST /summarize-campaign HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54510 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.65.1:61554 - "POST /generate-campaign-plan?mode=auto HTTP/1.1" 200 OK
+INFO:     192.168.65.1:53214 - "POST /summarize-campaign HTTP/1.1" 200 OK
+INFO:     192.168.65.1:35833 - "POST /generate-campaign-plan HTTP/1.1" 422 Unprocessable Entity
+INFO:     192.168.65.1:50999 - "POST /generate-campaign-plan?mode=cached HTTP/1.1" 404 Not Found
+INFO:     192.168.65.1:29410 - "POST /analyze-data HTTP/1.1" 404 Not Found

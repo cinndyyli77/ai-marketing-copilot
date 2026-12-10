@@ -1,0 +1,118 @@
+{
+  "campaign_plan": {
+    "campaign_name": "High-Yield Savings Account Launch",
+    "recommended_target_audience": {
+      "description": "Existing customers who previously responded positively to campaigns, older adults aged 60+, and students.",
+      "supporting_insight_ids": [
+        "SEG_001",
+        "SEG_004",
+        "SEG_006"
+      ]
+    },
+    "campaign_strategy": {
+      "objective": "Encourage existing bank customers to open a high-yield savings account.",
+      "positioning": "Professional, trustworthy, and clear communication of the account’s benefits.",
+      "duration_days": 28
+    },
+    "key_messages": [
+      {
+        "message": "Explore a competitive interest rate with our high-yield savings account.",
+        "brand_alignment": "Professional, trustworthy, and clear."
+      },
+      {
+        "message": "No monthly maintenance fee – keep more of what you save.",
+        "brand_alignment": "Professional, trustworthy, and clear."
+      },
+      {
+        "message": "Build toward your savings goals with a trusted banking partner.",
+        "brand_alignment": "Professional, trustworthy, and clear."
+      }
+    ],
+    "channel_plan": [
+      {
+        "channel": "email",
+        "reason": "Professional outreach that aligns with the brand style and allows detailed messaging.",
+        "supporting_insight_ids": []
+      },
+      {
+        "channel": "SMS",
+        "reason": "Concise reminder that reinforces email messages and reaches customers quickly.",
+        "supporting_insight_ids": []
+      }
+    ],
+    "content_calendar": [
+      {
+        "week": 1,
+        "channel": "email",
+        "content": "Subject: Explore a Competitive Rate for Your Savings\n\nDear [Name],\n\nLearn about our high-yield savings account with a competitive interest rate and no monthly maintenance fee. Review the account details and decide whether it fits your savings goals."
+      },
+      {
+        "week": 2,
+        "channel": "SMS",
+        "content": "Hi [Name], learn about our high-yield savings account with a competitive rate and no monthly maintenance fee: [campaign landing page]"
+      },
+      {
+        "week": 3,
+        "channel": "email",
+        "content": "Subject: Review the High-Yield Savings Account Details\n\nDear [Name],\n\nReview the competitive rate, absence of a monthly maintenance fee, eligibility requirements, and account terms before deciding whether to open an account."
+      },
+      {
+        "week": 4,
+        "channel": "SMS",
+        "content": "Reminder: Review our high-yield savings account, including the competitive rate and no monthly maintenance fee: [campaign landing page]"
+      }
+    ],
+    "budget_allocation": [
+      {
+        "category": "Email production",
+        "amount": 5000
+      },
+      {
+        "category": "SMS production",
+        "amount": 3000
+      },
+      {
+        "category": "Creative design",
+        "amount": 4000
+      },
+      {
+        "category": "Analytics",
+        "amount": 8000
+      }
+    ],
+    "evidence_used": [
+      {
+        "insight_id": "SEG_001",
+        "explanation": "Customers who said yes in a previous campaign had a response rate of 0.6511, 1.61x higher than the same-month average."
+      },
+      {
+        "insight_id": "SEG_004",
+        "explanation": "Customers aged 60+ had a response rate of 0.396, 1.12x higher than the same-month average."
+      },
+      {
+        "insight_id": "SEG_006",
+        "explanation": "Students had a response rate of 0.3143, 1.12x higher than the same-month average."
+      }
+    ],
+    "assumptions_and_limitations": [
+      "The historical data comes from Portuguese bank phone campaigns for term deposits; it is not causal evidence for email or SMS effectiveness.",
+      "Targeting based on previous outcome, age, or job is optional and subject to compliance review; it is not used as a sole eligibility criterion.",
+      "Response rates from phone contact methods are used only as a cautious reference; no direct evidence exists for email or SMS response rates.",
+      "The budget allocation is an illustrative planning assumption because the historical dataset contains no cost information.",
+      "The plan respects the constraint of no more than two contacts per channel."
+    ]
+  },
+  "metadata": {
+    "provider": "Groq",
+    "model": "openai/gpt-oss-20b",
+    "generated_at": "2026-12-10T04:14:27+00:00",
+    "mode": "cached_sample",
+    "attempts": 0,
+    "latency_seconds": 0.0,
+    "insights_source": "server",
+    "validation": {
+      "passed": true,
+      "errors": []
+    }
+  }
+}

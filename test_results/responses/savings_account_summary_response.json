@@ -1,0 +1,73 @@
+{
+  "summary": {
+    "campaign_name": "High-Yield Savings Account Launch",
+    "objective": "Encourage existing bank customers to open a high-yield savings account.",
+    "duration_days": 28,
+    "target_audience": "Existing customers who previously responded positively to campaigns, older adults aged 60+, and students.",
+    "channels": [
+      "email",
+      "SMS"
+    ],
+    "evidence_backed_channels": [],
+    "assumption_based_channels": [
+      "email",
+      "SMS"
+    ],
+    "total_budget": 20000,
+    "budget_breakdown": [
+      {
+        "category": "Email Campaign",
+        "amount": 12000,
+        "share": 0.6
+      },
+      {
+        "category": "SMS Campaign",
+        "amount": 6000,
+        "share": 0.3
+      },
+      {
+        "category": "Creative & Production",
+        "amount": 2000,
+        "share": 0.1
+      }
+    ],
+    "content_calendar_items": 4,
+    "weeks_covered": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "key_message_count": 3,
+    "cited_insights": [
+      {
+        "insight_id": "SEG_001",
+        "segment": "Said yes in a previous campaign",
+        "response_rate": 0.6511
+      },
+      {
+        "insight_id": "SEG_004",
+        "segment": "Age 60+",
+        "response_rate": 0.396
+      },
+      {
+        "insight_id": "SEG_006",
+        "segment": "Students",
+        "response_rate": 0.3143
+      }
+    ],
+    "limitations_count": 6
+  },
+  "summary_text": "High-Yield Savings Account Launch is a 28-day campaign on email and SMS with a total budget of 20,000. It cites 3 historical insight(s) (SEG_001, SEG_004, SEG_006). 0 of 2 channel(s) are backed by historical evidence; 2 rely on planning assumptions. The largest budget line is Email Campaign (60%). The calendar has 4 item(s) across week(s) 1, 2, 3, 4.",
+  "future_recommendations": [
+    "Pilot email and SMS with a small test group and track response before scaling, because the historical data covers phone campaigns only and does not measure email and SMS performance.",
+    "Report results separately for the cited segments and compare them with their historical phone response rates (Said yes in a previous campaign 65.1%; Age 60+ 39.6%; Students 31.4%) as a reference, not a target.",
+    "Treat the historical overall response rate (11.27%) only as a reference point: it comes from phone campaigns for term deposits, so set real targets after the first weeks of results.",
+    "Re-allocate the budget after the pilot. The dataset has no cost data, so the current split (largest line: Email Campaign, 60%) is a planning assumption.",
+    "Have compliance review the key messages and calendar against the 4 constraint(s) in the brief before launch."
+  ],
+  "validation": {
+    "passed": true,
+    "errors": []
+  }
+}

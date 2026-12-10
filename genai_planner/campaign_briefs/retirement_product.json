@@ -1,0 +1,20 @@
+{
+  "product_name": "Retirement Savings Account",
+  "product_description": "A retirement savings product designed to help eligible customers prepare for long-term financial goals. Eligibility, tax treatment, fees, and investment options may vary.",
+  "campaign_objective": "Encourage eligible existing bank customers to request more information about retirement savings options.",
+  "estimated_budget": 25000,
+  "target_platforms": [
+    "email",
+    "phone"
+  ],
+  "brand_style": "professional, educational, trustworthy, and clear",
+  "campaign_duration_days": 28,
+  "constraints": [
+    "Use only the supplied historical insights for data-based targeting.",
+    "Do not invent response rates, sample sizes, or customer statistics.",
+    "Do not guarantee investment returns or tax benefits.",
+    "Do not present campaign content as individualized financial or tax advice.",
+    "Clearly state that eligibility, fees, risks, and terms may apply.",
+    "Do not contact customers more than twice per channel."
+  ]
+}

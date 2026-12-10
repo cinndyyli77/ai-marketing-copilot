@@ -1,0 +1,27 @@
+{
+  "evaluation_status": "integrated_historical_data_test",
+  "plans_tested": 3,
+  "plans_passed": 3,
+  "plans_failed": 0,
+  "validation_pass_rate": 1.0,
+  "results": [
+    {
+      "campaign": "savings_account",
+      "passed": true,
+      "number_of_errors": 0,
+      "errors": []
+    },
+    {
+      "campaign": "credit_card",
+      "passed": true,
+      "number_of_errors": 0,
+      "errors": []
+    },
+    {
+      "campaign": "retirement_product",
+      "passed": true,
+      "number_of_errors": 0,
+      "errors": []
+    }
+  ]
+}

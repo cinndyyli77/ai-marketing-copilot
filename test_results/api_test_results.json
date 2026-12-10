@@ -1,0 +1,135 @@
+{
+  "run_at": "2026-12-10T04:30:42+00:00",
+  "base_url": "http://localhost:8000",
+  "requested_mode": "auto",
+  "groq_api_key_configured": true,
+  "model": "openai/gpt-oss-20b",
+  "tests_total": 13,
+  "tests_passed": 13,
+  "success_rate": 1.0,
+  "plans_returned_and_valid": "3/3",
+  "generation_latency_ms": {
+    "mean": 5733.1,
+    "min": 2809.1,
+    "max": 11500.9
+  },
+  "results": [
+    {
+      "test": "Health check",
+      "endpoint": "GET /health",
+      "expected_status": 200,
+      "status": 200,
+      "passed": true,
+      "latency_ms": 18.3,
+      "note": "key configured: True"
+    },
+    {
+      "test": "Customer insights",
+      "endpoint": "GET /customer-insights",
+      "expected_status": 200,
+      "status": 200,
+      "passed": true,
+      "latency_ms": 3.3,
+      "note": "41,176 records"
+    },
+    {
+      "test": "Analyze built-in UCI data",
+      "endpoint": "POST /analyze-data",
+      "expected_status": 200,
+      "status": 200,
+      "passed": true,
+      "latency_ms": 665.7,
+      "note": ""
+    },
+    {
+      "test": "List sample briefs",
+      "endpoint": "GET /sample-briefs",
+      "expected_status": 200,
+      "status": 200,
+      "passed": true,
+      "latency_ms": 3.4,
+      "note": ""
+    },
+    {
+      "test": "Generate plan: savings_account",
+      "endpoint": "POST /generate-campaign-plan",
+      "expected_status": 200,
+      "status": 200,
+      "passed": true,
+      "latency_ms": 2809.1,
+      "note": "mode=live, attempts=1, valid=True"
+    },
+    {
+      "test": "Summarize plan: savings_account",
+      "endpoint": "POST /summarize-campaign",
+      "expected_status": 200,
+      "status": 200,
+      "passed": true,
+      "latency_ms": 2.5,
+      "note": ""
+    },
+    {
+      "test": "Generate plan: credit_card",
+      "endpoint": "POST /generate-campaign-plan",
+      "expected_status": 200,
+      "status": 200,
+      "passed": true,
+      "latency_ms": 2889.3,
+      "note": "mode=live, attempts=1, valid=True"
+    },
+    {
+      "test": "Summarize plan: credit_card",
+      "endpoint": "POST /summarize-campaign",
+      "expected_status": 200,
+      "status": 200,
+      "passed": true,
+      "latency_ms": 6.3,
+      "note": ""
+    },
+    {
+      "test": "Generate plan: retirement_product",
+      "endpoint": "POST /generate-campaign-plan",
+      "expected_status": 200,
+      "status": 200,
+      "passed": true,
+      "latency_ms": 11500.9,
+      "note": "mode=live, attempts=1, valid=True"
+    },
+    {
+      "test": "Summarize plan: retirement_product",
+      "endpoint": "POST /summarize-campaign",
+      "expected_status": 200,
+      "status": 200,
+      "passed": true,
+      "latency_ms": 5.8,
+      "note": ""
+    },
+    {
+      "test": "Reject invalid brief (negative budget)",
+      "endpoint": "POST /generate-campaign-plan",
+      "expected_status": 422,
+      "status": 422,
+      "passed": true,
+      "latency_ms": 5.2,
+      "note": ""
+    },
+    {
+      "test": "Cached mode, unknown brief",
+      "endpoint": "POST /generate-campaign-plan",
+      "expected_status": 404,
+      "status": 404,
+      "passed": true,
+      "latency_ms": 3.7,
+      "note": ""
+    },
+    {
+      "test": "Unknown dataset name",
+      "endpoint": "POST /analyze-data",
+      "expected_status": 404,
+      "status": 404,
+      "passed": true,
+      "latency_ms": 2.8,
+      "note": ""
+    }
+  ]
+}

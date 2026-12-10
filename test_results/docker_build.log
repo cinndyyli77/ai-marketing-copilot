@@ -1,0 +1,154 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 982B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.7s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 390B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 5.95MB 0.0s done
+#4 DONE 0.1s
+
+#5 [1/8] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 done
+#5 sha256:226fb6b313b12ce882faf519cb42d6e89f8063b552103e61753eb9573b63fd13 248B / 248B 0.0s done
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 1.05MB / 12.06MB 0.2s
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 2.10MB / 12.06MB 0.3s
+#5 sha256:b37b16754da2430b6225ca41d206fdf4b06d72f378fa321a86dc20ee5823f6d8 0B / 1.27MB 0.2s
+#5 sha256:b37b16754da2430b6225ca41d206fdf4b06d72f378fa321a86dc20ee5823f6d8 1.27MB / 1.27MB 0.3s done
+#5 extracting sha256:b37b16754da2430b6225ca41d206fdf4b06d72f378fa321a86dc20ee5823f6d8 0.1s done
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 4.19MB / 12.06MB 0.5s
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 6.29MB / 12.06MB 0.6s
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 8.39MB / 12.06MB 0.8s
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 12.06MB / 12.06MB 0.9s done
+#5 extracting sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106
+#5 extracting sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 0.2s done
+#5 DONE 1.2s
+
+#5 [1/8] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:226fb6b313b12ce882faf519cb42d6e89f8063b552103e61753eb9573b63fd13 done
+#5 DONE 1.2s
+
+#6 [2/8] WORKDIR /app
+#6 DONE 0.1s
+
+#7 [3/8] COPY requirements.txt .
+#7 DONE 0.0s
+
+#8 [4/8] RUN pip install -r requirements.txt
+#8 0.748 Collecting fastapi==0.166.0 (from -r requirements.txt (line 2))
+#8 0.792   Downloading fastapi-0.166.0-py3-none-any.whl.metadata (27 kB)
+#8 0.823 Collecting uvicorn==0.56.0 (from -r requirements.txt (line 3))
+#8 0.832   Downloading uvicorn-0.56.0-py3-none-any.whl.metadata (6.8 kB)
+#8 0.999 Collecting pydantic==2.14.4 (from -r requirements.txt (line 4))
+#8 1.007   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#8 1.107 Collecting pandas==3.1.2 (from -r requirements.txt (line 5))
+#8 1.117   Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl.metadata (16 kB)
+#8 1.132 Collecting python-multipart==0.0.34 (from -r requirements.txt (line 6))
+#8 1.141   Downloading python_multipart-0.0.34-py3-none-any.whl.metadata (6.3 kB)
+#8 1.185 Collecting openai==3.65.0 (from -r requirements.txt (line 7))
+#8 1.196   Downloading openai-3.65.0-py3-none-any.whl.metadata (44 kB)
+#8 1.228 Collecting python-dotenv==1.2.4 (from -r requirements.txt (line 8))
+#8 1.237   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#8 1.267 Collecting starlette>=1.6.0 (from fastapi==0.166.0->-r requirements.txt (line 2))
+#8 1.275   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#8 1.291 Collecting anyio>=4.1.0 (from fastapi==0.166.0->-r requirements.txt (line 2))
+#8 1.299   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#8 1.317 Collecting typing-extensions>=4.8.0 (from fastapi==0.166.0->-r requirements.txt (line 2))
+#8 1.325   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#8 1.336 Collecting typing-inspection>=0.4.2 (from fastapi==0.166.0->-r requirements.txt (line 2))
+#8 1.343   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#8 1.358 Collecting annotated-doc>=0.0.2 (from fastapi==0.166.0->-r requirements.txt (line 2))
+#8 1.367   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#8 1.465 Collecting opentelemetry-api>=1.44.0 (from fastapi==0.166.0->-r requirements.txt (line 2))
+#8 1.474   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+#8 1.497 Collecting click>=7.0 (from uvicorn==0.56.0->-r requirements.txt (line 3))
+#8 1.508   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#8 1.526 Collecting h11>=0.8 (from uvicorn==0.56.0->-r requirements.txt (line 3))
+#8 1.538   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#8 1.553 Collecting annotated-types>=0.6.0 (from pydantic==2.14.4->-r requirements.txt (line 4))
+#8 1.562   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#8 1.925 Collecting pydantic-core==2.50.5 (from pydantic==2.14.4->-r requirements.txt (line 4))
+#8 1.973   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (6.6 kB)
+#8 2.071 Collecting numpy>=2.0.2 (from pandas==3.1.2->-r requirements.txt (line 5))
+#8 2.080   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (6.6 kB)
+#8 2.095 Collecting python-dateutil>=2.9.0 (from pandas==3.1.2->-r requirements.txt (line 5))
+#8 2.109   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+#8 2.126 Collecting httpx2<3,>=2.12.0 (from openai==3.65.0->-r requirements.txt (line 7))
+#8 2.137   Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)
+#8 2.182 Collecting jiter<1,>=0.16.0 (from openai==3.65.0->-r requirements.txt (line 7))
+#8 2.191   Downloading jiter-0.19.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (5.2 kB)
+#8 2.208 Collecting sniffio (from openai==3.65.0->-r requirements.txt (line 7))
+#8 2.218   Downloading sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+#8 2.239 Collecting idna>=2.8 (from anyio>=4.1.0->fastapi==0.166.0->-r requirements.txt (line 2))
+#8 2.253   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+#8 2.271 Collecting httpcore2==2.18.1 (from httpx2<3,>=2.12.0->openai==3.65.0->-r requirements.txt (line 7))
+#8 2.279   Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)
+#8 2.310 Collecting truststore>=0.10 (from httpx2<3,>=2.12.0->openai==3.65.0->-r requirements.txt (line 7))
+#8 2.331   Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+#8 2.352 Collecting tzdata (from python-dateutil>=2.9.0->pandas==3.1.2->-r requirements.txt (line 5))
+#8 2.361   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#8 2.380 Downloading fastapi-0.166.0-py3-none-any.whl (161 kB)
+#8 2.403 Downloading uvicorn-0.56.0-py3-none-any.whl (88 kB)
+#8 2.419 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#8 2.533 Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (11.5 MB)
+#8 3.154    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.5/11.5 MB 18.8 MB/s eta 0:00:00
+#8 3.165 Downloading python_multipart-0.0.34-py3-none-any.whl (32 kB)
+#8 3.178 Downloading openai-3.65.0-py3-none-any.whl (2.5 MB)
+#8 3.284    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 24.9 MB/s eta 0:00:00
+#8 3.295 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#8 3.306 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (2.1 MB)
+#8 3.406    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 22.3 MB/s eta 0:00:00
+#8 3.422 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#8 3.434 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#8 3.447 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#8 3.464 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#8 3.552 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#8 3.567 Downloading httpx2-2.18.1-py3-none-any.whl (99 kB)
+#8 3.584 Downloading httpcore2-2.18.1-py3-none-any.whl (87 kB)
+#8 3.606 Downloading jiter-0.19.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (335 kB)
+#8 3.644 Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (15.3 MB)
+#8 4.506    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.3/15.3 MB 17.7 MB/s eta 0:00:00
+#8 4.539 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#8 4.599 Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+#8 4.628 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#8 4.656 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#8 4.669 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#8 4.678 Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+#8 4.688 Downloading idna-3.21-py3-none-any.whl (69 kB)
+#8 4.703 Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+#8 4.715 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#8 4.792 Installing collected packages: tzdata, typing-extensions, truststore, sniffio, python-multipart, python-dotenv, numpy, jiter, idna, h11, click, annotated-types, annotated-doc, uvicorn, typing-inspection, python-dateutil, pydantic-core, opentelemetry-api, httpcore2, anyio, starlette, pydantic, pandas, httpx2, openai, fastapi
+#8 8.950 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.166.0 h11-0.16.0 httpcore2-2.18.1 httpx2-2.18.1 idna-3.21 jiter-0.19.0 numpy-2.5.5 openai-3.65.0 opentelemetry-api-1.46.1 pandas-3.1.2 pydantic-2.14.4 pydantic-core-2.50.5 python-dateutil-4.0.0 python-dotenv-1.2.4 python-multipart-0.0.34 sniffio-1.3.1 starlette-1.10.0 truststore-0.10.5 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.56.0
+#8 8.950 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 DONE 9.1s
+
+#9 [5/8] COPY app ./app
+#9 DONE 0.0s
+
+#10 [6/8] COPY data_analysis ./data_analysis
+#10 DONE 0.0s
+
+#11 [7/8] COPY genai_planner ./genai_planner
+#11 DONE 0.0s
+
+#12 [8/8] RUN useradd --create-home appuser && chown -R appuser /app
+#12 DONE 0.1s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 2.5s done
+#13 exporting manifest sha256:fefe4883e242eeacb7a76e8dd45eb3bc2c1694cc7219a41ec78657be26cbc9c4 done
+#13 exporting config sha256:b4b770aae9f8616909387a4666c79fed70bf0aaf7504f3355289b69267fa53e2 done
+#13 exporting attestation manifest sha256:4a7b56bebb61700eded5edf557d6ff5b403e59e1d1ee03420e02dc80d408e5cd done
+#13 exporting manifest list sha256:cfcc4f8aeee4be32862a7b6f2839b056ae0a689de059a6433656974a2de4e6c3 done
+#13 naming to docker.io/library/ai-marketing-copilot:latest done
+#13 unpacking to docker.io/library/ai-marketing-copilot:latest
+#13 unpacking to docker.io/library/ai-marketing-copilot:latest 0.9s done
+#13 DONE 3.4s

@@ -1,0 +1,20 @@
+{
+  "product_name": "Cashback Credit Card",
+  "product_description": "A credit card offering cashback rewards on eligible everyday purchases with no annual fee during the first year.",
+  "campaign_objective": "Encourage qualified existing bank customers to apply for the cashback credit card.",
+  "estimated_budget": 30000,
+  "target_platforms": [
+    "email",
+    "phone"
+  ],
+  "brand_style": "professional, helpful, and transparent",
+  "campaign_duration_days": 21,
+  "constraints": [
+    "Use only the supplied historical insights for data-based targeting.",
+    "Do not invent response rates, sample sizes, or customer statistics.",
+    "Do not use age, occupation, education, or another sensitive customer characteristic for credit eligibility or target-audience selection; use prior campaign engagement only and require compliance review.",
+    "Do not guarantee credit approval.",
+    "Clearly state that eligibility and terms apply.",
+    "Do not contact customers more than twice per channel."
+  ]
+}

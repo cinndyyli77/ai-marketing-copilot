@@ -1,0 +1,126 @@
+{
+  "campaign_plan": {
+    "campaign_name": "Cashback Credit Card Launch Campaign",
+    "recommended_target_audience": {
+      "description": "Customers who previously responded positively or negatively to bank campaigns, focusing on those who said yes or no in prior campaigns.",
+      "supporting_insight_ids": [
+        "SEG_001",
+        "SEG_002"
+      ]
+    },
+    "campaign_strategy": {
+      "objective": "Encourage qualified existing bank customers to apply for the cashback credit card.",
+      "positioning": "Professional, helpful, and transparent offering no annual fee for the first year.",
+      "duration_days": 21
+    },
+    "key_messages": [
+      {
+        "message": "Earn cashback on everyday purchases.",
+        "brand_alignment": "professional, helpful, transparent"
+      },
+      {
+        "message": "No annual fee for the first year.",
+        "brand_alignment": "professional, helpful, transparent"
+      },
+      {
+        "message": "Apply now to start earning rewards.",
+        "brand_alignment": "professional, helpful, transparent"
+      },
+      {
+        "message": "Eligibility and terms apply.",
+        "brand_alignment": "professional, helpful, transparent"
+      }
+    ],
+    "channel_plan": [
+      {
+        "channel": "email",
+        "reason": "Cost-effective broad reach and ability to personalize content.",
+        "supporting_insight_ids": []
+      },
+      {
+        "channel": "phone",
+        "reason": "Personalized outreach leveraging higher response rates for cellular contact.",
+        "supporting_insight_ids": [
+          "SEG_012"
+        ]
+      }
+    ],
+    "content_calendar": [
+      {
+        "week": 1,
+        "channel": "email",
+        "content": "Introduction to the Cashback Credit Card and its benefits."
+      },
+      {
+        "week": 1,
+        "channel": "phone",
+        "content": "Personal call to discuss how the card can fit the customer's needs."
+      },
+      {
+        "week": 2,
+        "channel": "email",
+        "content": "Reminder of the no annual fee offer and how to apply."
+      },
+      {
+        "week": 2,
+        "channel": "phone",
+        "content": "Follow-up call to answer questions and encourage application."
+      },
+      {
+        "week": 3,
+        "channel": "email",
+        "content": "Final reminder to apply before the promotion period ends."
+      },
+      {
+        "week": 3,
+        "channel": "phone",
+        "content": "Final call to confirm interest and guide through the application process."
+      }
+    ],
+    "budget_allocation": [
+      {
+        "category": "Email marketing",
+        "amount": 12000
+      },
+      {
+        "category": "Phone outreach",
+        "amount": 18000
+      }
+    ],
+    "evidence_used": [
+      {
+        "insight_id": "SEG_001",
+        "explanation": "Customers who said yes in a previous campaign had a response rate of 0.6511, 1.61x higher than the average for customers called in the same months."
+      },
+      {
+        "insight_id": "SEG_002",
+        "explanation": "Customers who said no in a previous campaign had a response rate of 0.1423, 0.70x the average for customers called in the same months."
+      },
+      {
+        "insight_id": "SEG_012",
+        "explanation": "Customers reached by cellular had a response rate of 0.1474, 1.05x the average for customers called in the same months."
+      }
+    ],
+    "assumptions_and_limitations": [
+      "Historical data comes from Portuguese bank term deposit phone campaigns; it is not direct evidence for a cashback credit card or email effectiveness.",
+      "The associations observed are not causal and do not guarantee future responses.",
+      "Eligibility and credit approval are not guaranteed; compliance review is required.",
+      "Age, occupation, education, and other sensitive characteristics are not used for targeting.",
+      "Contact frequency insights describe recorded calls and do not prove that changing frequency will change response rates.",
+      "Email effectiveness is assumed based on general marketing principles, not supported by the provided data."
+    ]
+  },
+  "metadata": {
+    "provider": "Groq",
+    "model": "openai/gpt-oss-20b",
+    "generated_at": "2026-12-10T04:30:11+00:00",
+    "mode": "live",
+    "attempts": 1,
+    "latency_seconds": 2.874,
+    "insights_source": "server",
+    "validation": {
+      "passed": true,
+      "errors": []
+    }
+  }
+}

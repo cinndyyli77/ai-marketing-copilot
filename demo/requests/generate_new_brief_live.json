@@ -1,0 +1,20 @@
+{
+  "campaign_brief": {
+    "product_name": "First-Time Saver Account",
+    "product_description": "An entry-level savings account with no minimum balance, intended for customers opening their first savings account with the bank.",
+    "campaign_objective": "Encourage existing checking-account customers to open their first savings account.",
+    "estimated_budget": 15000,
+    "target_platforms": [
+      "email",
+      "phone"
+    ],
+    "brand_style": "friendly, clear, and trustworthy",
+    "campaign_duration_days": 21,
+    "constraints": [
+      "Use only the supplied historical insights for data-based targeting.",
+      "Do not invent response rates, sample sizes, or customer statistics.",
+      "Do not use age, occupation, or education as the sole basis for eligibility.",
+      "Do not contact customers more than twice per channel."
+    ]
+  }
+}
