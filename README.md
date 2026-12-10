@@ -24,7 +24,7 @@ only statistics computed from real campaign data, (2) forcing a fixed JSON struc
 Requirements: Docker Desktop. A Groq API key is optional (see below).
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/cinndyyli77/ai-marketing-copilot.git
 cd ai-marketing-copilot
 
 # Optional: add a Groq key for live generation
